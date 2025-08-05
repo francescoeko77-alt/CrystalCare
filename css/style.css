@@ -1,0 +1,138 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: #f4f4f4;
+  color: #333;
+  transition: background 0.3s ease;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+header {
+  backdrop-filter: blur(20px);
+  background: rgba(255, 255, 255, 0.7);
+  box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  padding: 1rem;
+  margin: 0;
+  gap: 2rem;
+}
+
+nav a {
+  padding: 0.5rem 1.2rem;
+  border-radius: 15px;
+  transition: all 0.3s ease-in-out;
+  background: rgba(255,255,255,0.3);
+  backdrop-filter: blur(10px);
+}
+
+nav a:hover {
+  transform: scale(1.05);
+  background: rgba(255,255,255,0.6);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+}
+
+.hero {
+  text-align: center;
+  padding: 5rem 1rem;
+  background: linear-gradient(to bottom right, #ffffffdd, #e0e0e0dd);
+  border-radius: 0 0 50px 50px;
+}
+
+.services {
+  padding: 3rem 2rem;
+  text-align: center;
+}
+
+.services ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 2rem;
+}
+
+.services li {
+  margin-bottom: 1rem;
+  font-size: 1.2rem;
+}
+
+footer {
+  text-align: center;
+  padding: 2rem;
+  background: #ffffffcc;
+  backdrop-filter: blur(10px);
+  border-top: 1px solid #ccc;
+  margin-top: 3rem;
+}
+
+form input, form textarea, form button {
+  width: 90%;
+  max-width: 400px;
+  padding: 0.8rem;
+  margin-bottom: 1rem;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  outline: none;
+  font-size: 1rem;
+}
+
+form button {
+  background-color: rgba(255,255,255,0.5);
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+form button:hover {
+  transform: translateY(-3px) scale(1.03);
+  background-color: rgba(255,255,255,0.8);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.15);
+}
+
+/* Animations */
+.fade-in {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: all 0.8s ease-out;
+}
+
+.fade-in.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Review Boxes */
+.review {
+  background: rgba(255, 255, 255, 0.5);
+  backdrop-filter: blur(12px);
+  padding: 2rem;
+  margin: 2rem auto;
+  max-width: 600px;
+  border-radius: 20px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+  transition: all 0.3s ease-in-out;
+}
+
+.review:hover {
+  transform: scale(1.03);
+  background: rgba(255, 255, 255, 0.7);
+  box-shadow: 0 8px 24px rgba(0,0,0,0.15);
+}
+
+.review img {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 1rem;
+}
